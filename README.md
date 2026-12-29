@@ -81,4 +81,4 @@ Guides, screenshots and downloads for every extension at [techygeekshome.info/br
 
 ## Elsewhere
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/@techygeekshome) · [TikTok](https://www.tiktok.com/@techygeekshome) · [Twitch](https://www.twitch.tv/techygeekshome) · [Facebook](https://www.facebook.com/techygeekshome.info) · [X](https://x.com/TechyGeeks1) · [All links](https://techygeekshome.github.io/) · [Support on Ko-fi](https://ko-fi.com/techygeekshome)
+[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/@techygeekshome) · [TikTok](https://www.tiktok.com/@techygeekshome) · [Twitch](https://www.twitch.tv/techygeekshome) · [Facebook](https://www.facebook.com/techygeekshome.info) · [X](https://x.com/TechyGeeks1) · [Telegram](https://t.me/techygeekshomex) · [All links](https://techygeekshome.github.io/) · [Support on Ko-fi](https://ko-fi.com/techygeekshome)
