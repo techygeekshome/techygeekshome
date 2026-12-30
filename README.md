@@ -2,7 +2,7 @@
 
 <img src="banner.png" alt="techygeekshome_ : Windows fixes from an IT pro." width="100%">
 
-**Windows fixes from an IT pro.** Free Windows tools and browser extensions that each do one job well, plus 770+ guides at [techygeekshome.info](https://techygeekshome.info).
+**Windows fixes from an IT pro.** Free Windows tools and browser extensions that each do one job well, plus 770+ guides at [techygeekshome.info](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome).
 
 No ads, nothing bundled, no sign-up, no tracking.
 
@@ -28,7 +28,7 @@ No ads, nothing bundled, no sign-up, no tracking.
 | [MetaRestoreGeek](https://github.com/techygeekshome/MetaRestoreGeek) | Puts dates and locations from a Google Takeout export back into your photos. |
 | [Ultimate Settings Panel](https://github.com/techygeekshome/Ultimate-Settings-Panel) | 250+ Windows settings, tools and commands in one searchable panel. |
 
-Browse them all at [techygeekshome.info/geek-tools](https://techygeekshome.info/geek-tools/). Several are in winget:
+Browse them all at [techygeekshome.info/geek-tools](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome). Several are in winget:
 
 ```powershell
 winget search TechyGeeksHome
@@ -68,7 +68,7 @@ Free extensions for Chrome, Edge and other Chromium browsers. Everything runs on
 | [ColorGeek](https://github.com/techygeekshome/ColorGeek) | Pick any colour on screen and copy it as HEX, RGB or HSL. Checks contrast too. |
 | [Country Filter for X](https://github.com/techygeekshome/CountryFilterForX) | Hide or blur X posts and replies from the countries and regions you choose. |
 
-Guides, screenshots and downloads for every extension at [techygeekshome.info/browser-extensions](https://techygeekshome.info/browser-extensions/).
+Guides, screenshots and downloads for every extension at [techygeekshome.info/browser-extensions](https://techygeekshome.info/browser-extensions/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome).
 
 ## WordPress
 
@@ -81,4 +81,4 @@ Guides, screenshots and downloads for every extension at [techygeekshome.info/br
 
 ## Elsewhere
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/@techygeekshome) · [TikTok](https://www.tiktok.com/@techygeekshome) · [Twitch](https://www.twitch.tv/techygeekshome) · [Facebook](https://www.facebook.com/techygeekshome.info) · [X](https://x.com/TechyGeeks1) · [Telegram](https://t.me/techygeekshomex) · [All links](https://techygeekshome.github.io/) · [Support on Ko-fi](https://ko-fi.com/techygeekshome)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome) · [YouTube](https://www.youtube.com/@techygeekshome) · [TikTok](https://www.tiktok.com/@techygeekshome) · [Twitch](https://www.twitch.tv/techygeekshome) · [Facebook](https://www.facebook.com/techygeekshome.info) · [X](https://x.com/TechyGeeks1) · [Telegram](https://t.me/techygeekshomex) · [All links](https://techygeekshome.github.io/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome) · [Support on Ko-fi](https://ko-fi.com/techygeekshome)
