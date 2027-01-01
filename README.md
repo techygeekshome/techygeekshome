@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="techygeekshome_ : Windows fixes from an IT pro." width="100%">
+<img src="banner-2027.jpg" alt="TechyGeeksHome: It's usually one setting." width="100%">
 
 **Windows fixes from an IT pro.** Free Windows tools and browser extensions that each do one job well, plus 770+ guides at [techygeekshome.info](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=techygeekshome).
 
